@@ -22,7 +22,7 @@ import os
 from dotenv import load_dotenv
 
 # In order to import dataextraction functions
-sys.path.extend([["dataextraction/"]])
+sys.path.extend(["dataextraction/"])
 
 from tmgr_logger import TMLogger
 

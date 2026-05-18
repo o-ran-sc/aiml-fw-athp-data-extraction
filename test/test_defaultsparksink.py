@@ -23,7 +23,7 @@ from dotenv import load_dotenv
 
 load_dotenv('test/test_env.env') 
 os.environ['CODE_DIR_PATH']='test'       
-sys.path.extend([["dataextraction/"]])
+sys.path.extend(["dataextraction/"])
 
 from sink.DefaultSparkSink import DefaultSparkSink
 from ConfigHelper import ConfigHelper

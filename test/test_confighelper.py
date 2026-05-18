@@ -21,7 +21,7 @@ import sys
 import os
 from dotenv import load_dotenv
 
-sys.path.extend([["dataextraction/"]])
+sys.path.extend(["dataextraction/"])
 from ConfigHelper import ConfigHelper
 from tmgr_logger import TMLogger
 from sink.CassandraSink import CassandraSink
